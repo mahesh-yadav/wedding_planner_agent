@@ -1,6 +1,6 @@
 # Wedding Planner Agent 💍
 
-A sophisticated Wedding Planner Agent built with [LangGraph](https://github.com/langchain-ai/langgraph). This agent acts as a centralized coordinator that delegates tasks to specialized sub-agents to provide a comprehensive wedding planning experience, including travel, venue selection, and music curation.
+A Wedding Planner Agent that acts as a centralized coordinator that delegates tasks to specialized sub-agents to provide a comprehensive wedding planning experience, including travel, venue selection, and music curation.
 
 ## 🤖 Agents & Tools
 

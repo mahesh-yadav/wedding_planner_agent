@@ -1,0 +1,9 @@
+{
+    "dependencies": [
+        "."
+    ],
+    "graphs": {
+        "agent": "./src/coordinator.py:agent"
+    },
+    "env": ".env"
+}
